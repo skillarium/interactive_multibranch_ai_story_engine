@@ -1,0 +1,17 @@
+{
+  "num": 44,
+  "title": "Interactive Multi-Branch AI Story Engine",
+  "concept": "Conditional text generation",
+  "summary": "Choose branches and grow an interactive story.",
+  "kind": "story",
+  "labels": [
+    "story"
+  ],
+  "demo_map": {
+    "story": "story continues"
+  },
+  "range": [
+    1,
+    9
+  ]
+}
